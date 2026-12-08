@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <img src="https://img.shields.io/badge/São_José,_SC-Brasil-009C3B?style=for-the-badge">
+  <img src="badges/sao-jose-sc.svg" alt="São José, SC - Brasil">
 </p>
 
 ---
