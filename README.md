@@ -26,10 +26,10 @@ Analisando dados todos os dias, percebi que o maior problema raramente está no 
 
 ## 🏗️ Engenharia de Dados
 
-### [Dashboard de clima em tempo real](https://github.com/paulotavaresanalytics/dashboard_de_clima_tempo_real) · 🚧 em construção
+### [Dashboard de clima em tempo real](https://github.com/paulotavaresanalytics/dashboard_de_clima_tempo_real) · ✅ concluído
 Pipeline de **streaming**: um *producer* em Python coleta dados climáticos de uma API pública e publica em um tópico Kafka; um *consumer* lê o fluxo e atualiza um dashboard em tempo real.
 
-`Python` `Apache Kafka (KRaft)` `confluent-kafka` `Docker Compose`
+`Python` `Apache Kafka (Aiven)` `confluent-kafka` `Streamlit` `OpenWeather API`
 
 ### [Mini-ETL: análise da base Varejo](https://github.com/paulotavaresanalytics/Miniprojeto_PauloGomes_AnaliseDeDados_T6)
 Extração via API do Kaggle, transformação de tipos, tratamento de nulos "disfarçados" (`#N/D`), remoção de duplicatas e carga de um dataset limpo pronto para consumo. O README documenta **cada decisão de qualidade de dados** e o raciocínio por trás dela.
